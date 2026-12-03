@@ -6,12 +6,12 @@ brew "bash"
 brew "bat"
 # Resource monitor. C++ version and continuation of bashtop and bpytop
 brew "btop"
+# Incredibly fast JavaScript runtime, bundler, test runner, and package manager
+brew "bun"
 # GNU File, Shell, and Text utilities
 brew "coreutils"
 # Command-line csv viewer
 brew "csvlens"
-# View disk space usage and delete unwanted data, fast
-brew "dua-cli"
 # Select default apps for documents and URL schemes on macOS
 brew "duti"
 # Modern, maintained replacement for ls
@@ -28,8 +28,6 @@ brew "git"
 brew "lazygit"
 # Interpreter for the AWK Programming Language
 brew "mawk"
-# Deep clean and optimize your Mac
-brew "mole"
 # Incremental parsing library
 brew "tree-sitter"
 # Ambitious Vim-fork focused on extensibility and agility
@@ -40,6 +38,8 @@ brew "nvm"
 brew "ripgrep"
 # AI coding agent, built for the terminal
 brew "opencode"
+# PAM module for reattaching to the user's GUI (Aqua) session
+brew "pam-reattach"
 # PDF rendering library (based on the xpdf-3.0 code base)
 brew "poppler"
 # Persistent key-value database, with built-in net interface
@@ -52,6 +52,8 @@ brew "sevenzip"
 brew "stow"
 # Open source continuous file synchronization application
 brew "syncthing", restart_service: :changed
+# Official tldr client written in Rust
+brew "tlrc"
 # Terminal multiplexer
 brew "tmux"
 # Parser generator tool
@@ -64,36 +66,52 @@ brew "yazi"
 brew "zoxide"
 # UNIX shell (command interpreter)
 brew "zsh"
+# Agent orchestration platform
+cask "antigravity"
+# Terminal interface for Antigravity agents
+cask "antigravity-cli"
 # Platform for API documentation, debugging, and testing
 cask "apifox"
 # OpenAI's official ChatGPT desktop app
 cask "chatgpt"
+# Anthropic's official Claude AI desktop app
+cask "claude"
+# Terminal-based AI coding assistant
+cask "claude-code"
+# Clean keyboard and trackpad
+cask "cleanupbuddy"
+# OpenAI's coding agent that runs in your terminal
+cask "codex"
 # Teamwork app by Alibaba Group
 cask "dingtalk"
 # Voice and text chat software
 cask "discord"
 # Social software for creating music short videos
 cask "douyin"
+# Downloads videos from different websites
+cask "downie"
 # English dictionary
 cask "eudic"
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
+# San Francisco Mono with programming ligatures and Nerd Fonts icons
 cask "font-sf-mono-nerd-font-ligaturized"
 # Web browser
 cask "google-chrome"
+# Free and open-source media player
+cask "iina"
 # Terminal emulator as alternative to Apple's Terminal app
 cask "iterm2"
 # File archiver
 cask "keka"
-# Blocks all Keyboard and TouchBar input
-cask "keyboardcleantool"
 # Customise mouse behavior
 cask "linearmouse"
 # Open-source cross-platform alternative to AirDrop
 cask "localsend"
 # Full TeX Live distribution without GUI applications
 cask "mactex-no-gui"
-# Office suite
-cask "microsoft-office"
+# Model gateway for AI coding agents
+cask "magpie"
 # Minimal installer for conda
 cask "miniconda"
 # Smooths scrolling and set mouse scroll directions independently
@@ -102,6 +120,8 @@ cask "mos"
 cask "opencode-desktop"
 # Utility to uninstall apps and remove leftover files from old/uninstalled apps
 cask "pearcleaner"
+# Converts and edits video, audio or image files
+cask "permute"
 # Instant messaging tool
 cask "qq"
 # Music streaming service
@@ -110,6 +130,8 @@ cask "spotify"
 cask "stats"
 # Text editor for code, markup and prose
 cask "sublime-text"
+# Minimal GUI for AI code agents
+cask "t3-code"
 # Native database client for many database types
 cask "tablepro"
 # Messaging app with a focus on speed and security
@@ -118,6 +140,8 @@ cask "telegram"
 cask "tencent-lemon"
 # Instant fuzzy finder for files including system and hidden files
 cask "thelowtechguys-cling"
+# Configurable document editor that supports Markdown
+cask "typora"
 # Open-source code editor
 cask "visual-studio-code"
 # Free messaging and calling application
