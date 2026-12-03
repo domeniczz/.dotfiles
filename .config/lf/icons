@@ -661,6 +661,7 @@ cts/                    
 mts/                    
 nodejs/                 
 node_modules/           
+.nvm/                   
 nvm/                    
 .bun/                   
 bun/                    
@@ -2802,6 +2803,7 @@ jest-preset.mjs                      
 *.eps              
 *.erf              
 *.exr              
+*.fax              
 *.fff              
 *.fpx              
 *.gif              
@@ -2844,13 +2846,16 @@ jest-preset.mjs                      
 *.pgf              
 *.pgm              
 *.pic              
+*.pict             
 *.pjpg             
 *.png              
 *.pnm              
+*.pntg             
 *.ppm              
 *.ptx              
 *.pxn              
 *.qoi              
+*.qtif             
 *.r3d              
 *.raf              
 *.raw              
@@ -2969,6 +2974,7 @@ jest-preset.mjs                      
 *.mka              󰸪
 *.mmf              󰸪
 *.mogg             󰸪
+*.mp2              󰸪
 *.mp3              󰸪
 *.mpc              󰸪
 *.mtm              󰸪
@@ -3467,6 +3473,7 @@ jest-preset.mjs                      
 *.tmpl             󰜬
 *.templ            󰜬
 *.template         󰜬
+*.module           󱓐
 *.tree             󰙅
 *.sock             󰟨
 *.socket           󰟨
@@ -3721,7 +3728,10 @@ jest-preset.mjs                      
 *.xcode            
 *.xcodeproj        
 *.xcworkspace      
+*.xcworkspacedata  
 *.xcconfig         
+*.xcsettings       
+*.xcscheme         
 *.pbproj           
 *.pbxproj          
 *.iml              
@@ -3942,6 +3952,7 @@ jest-preset.mjs                      
 *.sh               
 *.tcsh             
 *.xsh              
+*.xonsh            
 *.yash             
 *.zsh              
 *.ps1              
